@@ -1907,6 +1907,10 @@ These answer an unauthenticated `initialize`. Add the URL and `/mcp reload`, not
   papers. Anonymous works; a token raises the limits. `https://huggingface.co/mcp`
 - **[Exa](https://docs.exa.ai/reference/exa-mcp)**. Neural web search built for agents.
   `https://mcp.exa.ai/mcp`
+- **[Health Vietnam](https://github.com/healthvietnam/healthvietnam.com)**. Evidence-based
+  clinical guides across 8 Southeast Asian languages plus 7 gateway locales, knowledge graph
+  traversal, and 37 stateless medical calculators (no API key required; educational reference).
+  `https://healthvietnam.com/mcp`
 
 ### Run locally over stdio
 
