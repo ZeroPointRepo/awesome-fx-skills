@@ -1040,6 +1040,17 @@ as a shell command works too, and fx installs it itself without running npx.
 
   </details>
 
+- **Animate a product photo, portrait, or scene into video** with [magic-hour-image-to-video](https://github.com/magichourhq/skills) by [magichourhq](https://github.com/magichourhq). Turns an approved still into an AI-generated video clip via [Magic Hour](https://magichour.ai/products/image-to-video); requires a Magic Hour account or API key and usage credits (free signup credits included). 20★, MIT.
+
+  <details>
+  <summary>Install</summary>
+
+  ```sh
+  /skills add magichourhq/skills --skill magic-hour-image-to-video
+  ```
+
+  </details>
+
 ### Languages and frameworks
 
 - **Write React and Next.js the way Vercel does** with [vercel-react-best-practices](https://github.com/vercel-labs/agent-skills) by [vercel-labs](https://github.com/vercel-labs). Performance guidance from Vercel Engineering, applied while the code is written. 35.9k★.
