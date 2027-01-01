@@ -1889,6 +1889,9 @@ the chain fx walks. Add the URL, `/mcp reload`, `/mcp auth <name> --open`.
   and it takes a static token too. `https://mcp.apify.com`
 - **[Globalping](https://globalping.io/)**. Ping, traceroute, DNS, and HTTP checks from a global
   probe network. `https://mcp.globalping.dev/sse`
+- **[Zipline](https://zipline.fast/docs/mcp)**. GitHub Actions runs, job logs, re-runs, and costs on
+  Zipline's hosted runners. Needs a Zipline account: free tier, then paid by usage.
+  `https://zipline.fast/mcp`
 
 ### No account needed
 
